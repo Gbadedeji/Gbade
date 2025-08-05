@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fashion Hub</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background-color: #000;
+      color: #fff;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1rem;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1495121605193-b116b5b9c4df?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+    }
+
+    .collection {
+      padding: 60px 20px;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+
+    .collection h3 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .item {
+      background: white;
+      padding: 15px;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .item h4 {
+      margin: 15px 0 5px;
+    }
+
+    .about {
+      padding: 60px 20px;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .about h3 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Fashion Hub</h1>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Style That Speaks</h2>
+  </section>
+
+  <section class="collection" id="collection">
+    <h3>Featured Collection</h3>
+    <div class="items">
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=500&q=80" alt="Fashion Item 1" />
+        <h4>Urban Streetwear</h4>
+        <p>Bold & edgy styles for modern city life.</p>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=500&q=80" alt="Fashion Item 2" />
+        <h4>Chic Elegance</h4>
+        <p>Minimalist design meets luxury textures.</p>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1519741491040-6ca1f488365c?auto=format&fit=crop&w=500&q=80" alt="Fashion Item 3" />
+        <h4>Classic Revival</h4>
+        <p>Timeless pieces reimagined for today.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h3>About Us</h3>
+    <p>
+      At Fashion Hub, we believe fashion is more than just clothing—it's an expression of identity.
+      Our mission is to provide trendsetting pieces that inspire confidence and creativity.
+    </p>
+  </section>
+
+  <footer id="contact">
+    <p>Contact us: info@fashionhub.com | © 2025 Fashion Hub</p>
+  </footer>
+
+</body>
+</html>
